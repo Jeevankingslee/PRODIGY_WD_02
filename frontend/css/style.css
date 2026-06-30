@@ -1,0 +1,123 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body{
+    margin:0;
+    padding:40px;
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    box-sizing:border-box;
+    transition:.3s;
+}
+input:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 6px rgba(37,99,235,.25);
+}
+.show-password{
+    margin:10px 0;
+}
+
+.show-password label{
+    display:flex;
+    align-items:center;
+    gap:4px;          /* Reduce gap */
+    cursor:pointer;
+    width:fit-content;
+}
+
+.show-password input[type="checkbox"]{
+    margin:0;         /* Remove default browser margin */
+    width:16px;
+    height:16px;
+}
+button{
+    padding:12px 22px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.employee{
+    border:1px solid gray;
+    padding:15px;
+    margin-top:10px;
+}
+h1{
+    margin-top:0;
+    font-size:42px;
+    font-weight:700;
+}
+
+h2{
+    margin-top:35px;
+    font-size:30px;
+}
+#addBtn{
+    background:#22c55e;
+    color:white;
+}
+
+#addBtn:hover{
+    background:#16a34a;
+    transform:translateY(-2px);
+}
+
+.edit-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.edit-btn:hover{
+    background:#1d4ed8;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:white;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+.logout-btn{
+    background:#111827;
+    color:white;
+}
+
+.logout-btn:hover{
+    background:black;
+}
+.employee{
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:20px;
+    margin-top:18px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+.employee button{
+    margin-right:10px;
+    margin-top:10px;
+}
